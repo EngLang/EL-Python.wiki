@@ -2,6 +2,8 @@ The following is a list of resources that can be used to create the database of 
 
 ## General Sources
 
+**dictionary** ([https://github.com/adambom/dictionary](https://github.com/adambom/dictionary)): A JSON representation of Webster's Unabridged Dictionary.
+
 **Roget's Thesaurus** ([http://www.nzdl.org/ELKB/index.html#download](http://www.nzdl.org/ELKB/index.html#download)): This is an Electronic Lexical Knowledge Base ELKB for synonyms and semantic distance. Although most of the parsers and AI processors are written in Java, the site includes many files / resources that may be of use. Also includes stopwords, morphological processing rules, and alternative spellings.
 
 **WordNet** ([ftp://www.ai.mit.edu/people/naha/WordNet/WordNet.html](ftp://www.ai.mit.edu/people/naha/WordNet/WordNet.html)): A large lexical database of English. Nouns, verbs, adjectives and adverbs are grouped into sets of cognitive synonyms (synsets), each expressing a distinct concept. WordNet's structure makes it a useful tool for computational linguistics and natural language processing. There is also a [CommonLisp](ftp://www.ai.mit.edu/people/naha/WordNet/WordNet.html) interface for this library.
