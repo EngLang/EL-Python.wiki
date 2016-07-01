@@ -1,0 +1,1 @@
+EngLang relies heavily on the process of analyzing, parsing, and making sense of human text. This section includes research and relevant information on the categories of words, sentence structure, and other grammatical information that will prove useful in development.
